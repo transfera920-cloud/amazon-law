@@ -7,6 +7,7 @@ import RelatedChapters from './components/RelatedChapters';
 import KeyTakeaways from './components/KeyTakeaways';
 import PreTripChecklist from './components/PreTripChecklist';
 import Footer from './components/Footer';
+import {SummaryField,FaqAuthor} from './components/UpgradeSections';
 import { ArrowUp, ListFilter, CheckSquare, Layers } from 'lucide-react';
 
 export default function App() {
@@ -84,7 +85,7 @@ export default function App() {
       <Header activeSection={activeSection} />
 
       {/* Hero */}
-      <Hero />
+      <Hero /><SummaryField />
 
       {/* Main Content Area */}
       <div className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
@@ -191,7 +192,7 @@ export default function App() {
       </div>
 
       {/* Footer & Disclaimer */}
-      <Footer />
+      <FaqAuthor /><Footer />
 
       {/* Floating Back to Top Button */}
       {showScrollTop && (
